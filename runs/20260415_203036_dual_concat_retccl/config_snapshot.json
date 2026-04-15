@@ -1,0 +1,63 @@
+{
+  "ATTENTION_CSV_DIR": "/share/home/yanghb/crossAttention/runs/20260415_203036_dual_concat_retccl/eval",
+  "AUX_NUM_CLASSES": 4,
+  "BATCH_SIZE": 8,
+  "CLASSNAME": [
+    "NAFLD",
+    "AIH",
+    "OS",
+    "PBC",
+    "DILI"
+  ],
+  "CLASS_NAMES": [
+    "NAFLD",
+    "AIH",
+    "OS",
+    "PBC",
+    "DILI"
+  ],
+  "CROSS_ATTENTION_HEADS": 4,
+  "CROSS_ATTENTION_TOKENS": 4,
+  "DATA_ROOT": "/share/home/yanghb/liver/easy_model/data/order_splite",
+  "DEVICE": "cuda",
+  "EPOCHS": 50,
+  "EVAL_TSNE": true,
+  "FEATURE_EXTRACTOR": "retccl",
+  "FUSION_TYPE": "concat",
+  "HEADS": 2,
+  "HIDDEN_DIM": 64,
+  "INPUT_DIM": 2048,
+  "MODEL_TYPE": "dual",
+  "NUM_CLASSES": 5,
+  "NUM_HEADS": 2,
+  "PE_DIM": 64,
+  "RESUME": "checkpoints/best_model.pth",
+  "RUNS_ROOT": "runs",
+  "RUN_DIR": "/share/home/yanghb/crossAttention/runs/20260415_203036_dual_concat_retccl",
+  "RUN_ID": "20260415_203036_dual_concat_retccl",
+  "RUN_NAME": "",
+  "SAVE_ATTENTION": true,
+  "SAVE_DIR": "/share/home/yanghb/crossAttention/runs/20260415_203036_dual_concat_retccl/checkpoints",
+  "TEMPERATURE_PATH": "/share/home/yanghb/crossAttention/runs/20260415_203036_dual_concat_retccl/eval/temperature_scaling/temperature.json",
+  "TRAIN6_DIR": "train6",
+  "TRAIN_DIR": "train",
+  "UNI2_EMBED_DIM": 1536,
+  "UNI2_HF_MODEL_NAME": "hf-hub:MahmoodLab/UNI2-h",
+  "UNI2_IMAGE_MEAN": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "UNI2_IMAGE_SIZE": 224,
+  "UNI2_IMAGE_STD": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "UNI2_LOCAL_WEIGHTS_PATH": "",
+  "USE_AUX_LABEL": true,
+  "USE_AUX_TASK": true,
+  "USE_GRAPH_CROSS_ATTENTION": true,
+  "VAL6_DIR": "test6",
+  "VAL_DIR": "test"
+}
